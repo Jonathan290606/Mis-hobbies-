@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Hobbies - Jonathan</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #1e293b;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        header {
+            background-color: #0f172a;
+            color: #ffffff;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            max-width: 650px;
+            margin: 0 auto 20px auto;
+            color: #cbd5e1;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 18px 0;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 10px;
+        }
+
+        nav a {
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            color: #ffffff;
+        }
+
+        .btn {
+            background-color: #3b82f6;
+            color: #ffffff;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 5px;
+            transition: background-color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #2563eb;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        section {
+            background-color: #ffffff;
+            padding: 20px 25px;
+            margin-bottom: 20px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+
+        h2 {
+            color: #0f172a;
+            border-bottom: 2px solid #3b82f6;
+            padding-bottom: 6px;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: #1d4ed8;
+            margin-bottom: 8px;
+        }
+
+        p {
+            text-align: justify;
+        }
+
+        article {
+            background-color: #f8fafc;
+            border-left: 4px solid #3b82f6;
+            padding: 12px 15px;
+            margin-top: 15px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #1e293b;
+            color: #ffffff;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f1f5f9;
+        }
+
+        #recomendacion-texto {
+            font-weight: bold;
+            color: #1d4ed8;
+            margin-top: 12px;
+            min-height: 24px;
+        }
+
+        #saludo-texto {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        hr {
+            display: none;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            padding: 15px;
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        /* Estilos para el Modo Oscuro activado con JavaScript */
+        body.modo-oscuro {
+            background-color: #0f172a;
+            color: #e2e8f0;
+        }
+
+        body.modo-oscuro section {
+            background-color: #1e293b;
+            border-color: #334155;
+        }
+
+        body.modo-oscuro h2 {
+            color: #f8fafc;
+        }
+
+        body.modo-oscuro h3,
+        body.modo-oscuro #recomendacion-texto {
+            color: #38bdf8;
+        }
+
+        body.modo-oscuro article {
+            background-color: #0f172a;
+            border-left-color: #38bdf8;
+        }
+
+        body.modo-oscuro th,
+        body.modo-oscuro td {
+            border-color: #334155;
+        }
+
+        body.modo-oscuro tr:nth-child(even) {
+            background-color: #273549;
+        }
+
+        body.modo-oscuro footer {
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mis Hobbies y Pasatiempos</h1>
+        <p>Hola, soy Jonathan. Esta es una página hecha con HTML, CSS y JavaScript donde comparto lo que más disfruto hacer en mi tiempo libre.</p>
+        <nav>
+            <ul>
+                <li><a href="#valorant">VALORANT con amigos</a></li>
+                <li><a href="#otros-juegos">Otros videojuegos</a></li>
+                <li><a href="#anime">Ver anime</a></li>
+                <li><a href="#resumen">Resumen semanal</a></li>
+            </ul>
+        </nav>
+        <button id="btnTema" class="btn" type="button">Cambiar a modo oscuro</button>
+    </header>
+
+    <hr>
+
+    <main>
+        <section id="valorant">
+            <h2>VALORANT en Discord</h2>
+            <p>Uno de mis pasatiempos favoritos es jugar <strong>VALORANT</strong> mientras estoy en llamada por Discord con mis amigos. Es la mejor forma de pasar el rato, coordinar jugadas y reírse un buen rato.</p>
+            <h3>Lo que más disfruto de estas partidas:</h3>
+            <ul>
+                <li>Comunicación y estrategias en equipo por voz en Discord.</li>
+                <li>Partidas competitivas y casuales.</li>
+                <li>Compartir buenos momentos y jugadas con amigos.</li>
+            </ul>
+        </section>
+
+        <section id="otros-juegos">
+            <h2>Otros videojuegos que me encantan</h2>
+            <p>Además de los shooters tácticos, también disfruto mucho de juegos de rol y de acción con grandes historias:</p>
+            <article>
+                <h3>Saga Persona</h3>
+                <ul>
+                    <li><strong>Persona 3:</strong> Una historia inolvidable y gran banda sonora.</li>
+                    <li><strong>Persona 5:</strong> Estilo visual increíble, personajes carismáticos y un sistema de combate muy entretenido.</li>
+                </ul>
+            </article>
+            <article>
+                <h3>Batman: Arkham</h3>
+                <p>Me encanta la saga <em>Batman: Arkham</em> por su ambientación oscura, su combate fluido y sentirse como el verdadero Caballero de la Noche explorando Ciudad Gótica.</p>
+            </article>
+        </section>
+
+        <section id="anime">
+            <h2>Ver anime</h2>
+            <p>Cuando quiero relajarme sin usar el teclado o el control, me gusta sentarme a ver anime y seguir buenas historias, batallas épicas y buena animación.</p>
+            <ol>
+                <li>Seguir series largas y emocionantes como <strong>One Piece</strong>.</li>
+                <li>Descubrir nuevos estrenos cada temporada.</li>
+                <li>Recomendar y comentar episodios con amigos.</li>
+            </ol>
+        </section>
+
+        <section id="resumen">
+            <h2>Resumen de mis hobbies</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Hobby</th>
+                        <th>Categoría</th>
+                        <th>Con quién lo disfruto</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>VALORANT</td>
+                        <td>Videojuego competitivo (FPS)</td>
+                        <td>Amigos en llamada por Discord</td>
+                    </tr>
+                    <tr>
+                        <td>Persona 3 y Persona 5</td>
+                        <td>Videojuegos RPG</td>
+                        <td>En solitario</td>
+                    </tr>
+                    <tr>
+                        <td>Saga Batman: Arkham</td>
+                        <td>Acción y aventura</td>
+                        <td>En solitario</td>
+                    </tr>
+                    <tr>
+                        <td>Anime</td>
+                        <td>Entretenimiento / Series</td>
+                        <td>En solitario o comentando con amigos</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="interactivo">
+            <h2>¿Qué hago hoy?</h2>
+            <p>Presiona el botón para que JavaScript elija aleatoriamente uno de mis hobbies para disfrutar hoy.</p>
+            <button id="btnRecomendacion" class="btn" type="button">Elegir hobby al azar</button>
+            <p id="recomendacion-texto"></p>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <button id="btnSaludo" class="btn" type="button">Mostrar saludo</button>
+        <p id="saludo-texto"></p>
+        <p>© 2026 - Página creada con HTML, CSS y JavaScript por Jonathan.</p>
+    </footer>
+
+    <script>
+        // 1. Cambiar entre modo claro y modo oscuro
+        const btnTema = document.getElementById("btnTema");
+        btnTema.addEventListener("click", function () {
+            document.body.classList.toggle("modo-oscuro");
+
+            if (document.body.classList.contains("modo-oscuro")) {
+                btnTema.innerText = "Cambiar a modo claro";
+            } else {
+                btnTema.innerText = "Cambiar a modo oscuro";
+            }
+        });
+
+        // 2. Recomendación aleatoria de hobby
+        const hobbies = [
+            "Hoy toca jugar unas partidas de VALORANT en Discord con amigos.",
+            "Hoy toca avanzar en la historia de Persona 3.",
+            "Hoy toca explorar los palacios en Persona 5.",
+            "Hoy toca patrullar Ciudad Gótica en Batman: Arkham.",
+            "Hoy toca relajarse viendo unos episodios de One Piece."
+        ];
+
+        const btnRecomendacion = document.getElementById("btnRecomendacion");
+        const textoRecomendacion = document.getElementById("recomendacion-texto");
+
+        btnRecomendacion.addEventListener("click", function () {
+            const indiceAleatorio = Math.floor(Math.random() * hobbies.length);
+            textoRecomendacion.innerText = hobbies[indiceAleatorio];
+        });
+
+        // 3. Mostrar un saludo interactivo en el footer
+        const btnSaludo = document.getElementById("btnSaludo");
+        const textoSaludo = document.getElementById("saludo-texto");
+
+        btnSaludo.addEventListener("click", function () {
+            textoSaludo.innerText = "¡Gracias por visitar mi página de hobbies, nos vemos en la próxima partida!";
+        });
+    </script>
+</body>
+</html>
